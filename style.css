@@ -1,0 +1,304 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Nunito', sans-serif;
+    background: #f6f0ff;
+    color: #403451;
+    padding: 40px 20px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Main heading */
+h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 3.5rem;
+    text-align: center;
+    color: #7655a5;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Subtitle */
+p {
+    text-align: center;
+    color: #9586a8;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* Search form */
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    max-width: 600px;
+    margin: 0 auto 45px;
+    padding: 12px;
+    background: #ffffff;
+    border: 2px solid #e5d8fa;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #cbb9e633;
+    position: relative;
+    z-index: 2;
+}
+
+/* Search input */
+#search {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 18px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+    color: #403451;
+}
+
+#search::placeholder {
+    color: #b4a5c7;
+}
+
+/* Search button */
+#searchbtn {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 18px;
+    background: #9b7bd0;
+    color: white;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#searchbtn:hover {
+    background: #7655a5;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px #9b7bd055;
+}
+
+/* Image gallery */
+#resultShow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* Image cards */
+#resultShow img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px #b9a5d633;
+    transition: 0.35s ease;
+    cursor: pointer;
+}
+
+#resultShow img:hover {
+    transform: translateY(-8px) rotate(-1deg);
+    box-shadow: 0 15px 30px #9b7bd055;
+    border-color: #e8dcff;
+}
+
+/* New mixed emoji decorations */
+.emoji-border {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.emoji {
+    position: absolute;
+    font-size: 27px;
+    opacity: 0.85;
+    animation: float 4s ease-in-out infinite;
+    filter: drop-shadow(0 3px 4px #9b7bd522);
+}
+
+/* Top decorations */
+.emoji1 {
+    top: 5%;
+    left: 4%;
+}
+
+.emoji2 {
+    top: 18%;
+    left: 2%;
+    animation-delay: 1s;
+}
+
+.emoji3 {
+    top: 35%;
+    left: 5%;
+    animation-delay: 2s;
+}
+
+.emoji4 {
+    top: 55%;
+    left: 2%;
+}
+
+.emoji5 {
+    top: 75%;
+    left: 5%;
+    animation-delay: 1.5s;
+}
+
+.emoji6 {
+    top: 90%;
+    left: 15%;
+}
+
+/* Right decorations */
+.emoji7 {
+    top: 4%;
+    right: 5%;
+    animation-delay: 1s;
+}
+
+.emoji8 {
+    top: 20%;
+    right: 3%;
+}
+
+.emoji9 {
+    top: 40%;
+    right: 5%;
+    animation-delay: 2s;
+}
+
+.emoji10 {
+    top: 60%;
+    right: 2%;
+}
+
+.emoji11 {
+    top: 80%;
+    right: 5%;
+    animation-delay: 1.5s;
+}
+
+.emoji12 {
+    top: 92%;
+    right: 20%;
+}
+
+/* Extra floating decorations */
+.emoji13 {
+    top: 3%;
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.emoji14 {
+    top: 4%;
+    right: 30%;
+}
+
+.emoji15 {
+    bottom: 3%;
+    left: 40%;
+    animation-delay: 1s;
+}
+
+.emoji16 {
+    bottom: 4%;
+    right: 40%;
+}
+
+.emoji17 {
+    top: 30%;
+    left: 12%;
+    animation-delay: 1.5s;
+}
+
+.emoji18 {
+    top: 65%;
+    right: 12%;
+}
+
+.emoji19 {
+    bottom: 15%;
+    left: 12%;
+    animation-delay: 2s;
+}
+
+.emoji20 {
+    bottom: 15%;
+    right: 12%;
+}
+
+/* Floating animation */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(-8deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(8deg);
+    }
+}
+
+/* Mobile design */
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    form {
+        gap: 5px;
+        padding: 8px;
+    }
+
+    #search {
+        padding: 12px;
+    }
+
+    #searchbtn {
+        padding: 12px 18px;
+    }
+
+    #resultShow {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #resultShow img {
+        height: 180px;
+        border-radius: 18px;
+        border-width: 3px;
+    }
+
+    .emoji {
+        font-size: 20px;
+    }
+
+    .emoji13, .emoji14, .emoji17, .emoji18 {
+        display: none;
+    }
+}
